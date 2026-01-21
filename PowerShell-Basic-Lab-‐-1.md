@@ -1,7 +1,13 @@
 #### Part-1 Networking
 
 1. Get IPv4 Address from Ethernet Interface
+<img width="751" height="387" alt="{30CD3A95-A087-4531-9BAE-47C1BBE9383A}" src="https://github.com/user-attachments/assets/e0dc91fc-c1ec-4a14-9cec-65dbaf7dd151" />
+
+
 2. Get IPv4 PrefixLength from Ethernet Interface
+
+<img width="741" height="472" alt="{9492A410-02EA-4238-B487-B7FBFE2C0794}" src="https://github.com/user-attachments/assets/8e590c4d-3493-464c-8d8b-88586348a531" />
+
 
 3. Show me what classes there is of Win32 library that starts with net
 4. Sort alphabetically
