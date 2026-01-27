@@ -12,8 +12,14 @@
 3. Show me what classes there is of Win32 library that starts with net
 4. Sort alphabetically
 
+<img width="969" height="333" alt="image" src="https://github.com/user-attachments/assets/2795ed7d-fcf1-4710-8c57-f9a602d1e55f" />
+
+
+
 5. Get DHCP Server IP 
 6. Hide the table headers
+
+<img width="977" height="231" alt="image" src="https://github.com/user-attachments/assets/492aa0d2-61bd-47fd-a923-558dcb0168d9" />
 
 7. Get DNS Server IPs for Ethernet interface and only display the first one
 
