@@ -45,6 +45,34 @@ a* does not match banana
 does not match ran
 
 `* - match any character as a literal (not a wildcard)
+12`*4 matches 12*4
+13`*4 does not match 1234
 
+[] - match a range
+[a-l] matches book, cook, and look | does not match took
 
+[] - matches specific characters
+[bc]ook matches book and cook | does not match hook
 ```
+
+#### Regex and -match
+
+-match checks if string contains regex:
+
+'book' -match 'oo' -> returns true
+
+-contains checks if a value is in a collection
+
+### Arrays
+
+#### Initialization and count
+
+@ sign is used to define arrays and collections
+
+Count gives number of elements
+
+#### Array access 
+
+<img width="790" height="198" alt="{2AB2CFD6-EC09-48C9-9461-3A4537BBFC42}" src="https://github.com/user-attachments/assets/7fdaa965-814e-448b-a798-801784a241a8" />
+
+<img width="730" height="306" alt="{F18FC279-A5E0-4D40-BC83-F8BE2EA8BD96}" src="https://github.com/user-attachments/assets/c8283906-e0cc-4246-86ca-7e35e47ee0ea" />
